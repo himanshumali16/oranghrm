@@ -1,0 +1,15 @@
+all:
+  doctrine:
+    class: sfDoctrineDatabase
+    param:
+      dsn: 'mysql:host=10.4.1.9;port=3306;dbname=orangehrm4;charset=utf8mb4'
+      username: root
+      password: wood@123
+      attributes: { export: tables }
+test:
+  doctrine:
+    class: sfDoctrineDatabase
+    param:
+      dsn: 'mysql:host=10.4.1.9;port=3306;dbname=test_orangehrm4;charset=utf8mb4'
+      username: root
+      password: wood@123

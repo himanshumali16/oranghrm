@@ -1,0 +1,50 @@
+Client Info
+
+User Agent : Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Remote Address : ::1
+
+Server Info
+
+Host : localhost
+PHP Version : 7.4.33
+Server : Apache/2.4.41 (Ubuntu)
+Admin : webmaster@localhost
+
+Document Root : /var/www/html
+ROOT_PATH : /var/www/html/orangehrm-4.10.1
+
+OrangeHRM Installation Log
+
+Wed, 12 Nov 2025 11:56:21 +0530 DB Creation - Starting
+Wed, 12 Nov 2025 11:56:21 +0530 DB Creation - Done
+Wed, 12 Nov 2025 11:56:21 +0530 DB Creation - No Errors
+Wed, 12 Nov 2025 11:56:23 +0530 Fill Data Phase 1 - Starting
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - Connected to the DB Server
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - Selected the DB
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - Reading DB Script
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - Opened DB Script
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - Read DB script
+Wed, 12 Nov 2025 11:56:24 +0530 Fill Data Phase 1 - There are 325 Statements in the DB script
+Wed, 12 Nov 2025 11:57:16 +0530 MySQL Procedure Error:No database selected
+Wed, 12 Nov 2025 11:57:16 +0530 Fill Data Phase 1 - Done
+Wed, 12 Nov 2025 11:57:16 +0530 Fill Data Phase 1 - No Errors
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Starting
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Connected to the DB Server
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Selected the DB
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Reading DB Script
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Opened DB Script
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - Read DB script
+Wed, 12 Nov 2025 11:57:18 +0530 Fill Data Phase 2 - There are 217 Statements in the DB script
+Wed, 12 Nov 2025 11:57:27 +0530 MySQL Event Error:No database selected
+Wed, 12 Nov 2025 11:57:27 +0530 Fill Data Phase 1 - Connected to the DB Server
+Wed, 12 Nov 2025 11:57:28 +0530 Fill Data Phase 2 - Done
+Wed, 12 Nov 2025 11:57:28 +0530 Fill Data Phase 2 - No Errors
+Wed, 12 Nov 2025 11:57:30 +0530 Create DB user - Starting
+Wed, 12 Nov 2025 11:57:30 +0530 Create DB user - Done
+Wed, 12 Nov 2025 11:57:30 +0530 Create DB user - No Errors
+Wed, 12 Nov 2025 11:57:32 +0530 Create OrangeHRM user - Starting
+Wed, 12 Nov 2025 11:57:32 +0530 Create OrangeHRM user - Done
+Wed, 12 Nov 2025 11:57:32 +0530 Create OrangeHRM user - No Errors
+Wed, 12 Nov 2025 11:57:34 +0530 Write Conf - Starting
+Wed, 12 Nov 2025 11:57:34 +0530 Write Conf - Done
+Wed, 12 Nov 2025 11:57:34 +0530 Write Conf - No Errors
