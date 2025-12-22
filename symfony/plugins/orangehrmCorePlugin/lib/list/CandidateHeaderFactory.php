@@ -51,20 +51,12 @@ class CandidateHeaderFactory extends ohrmListConfigurationFactory {
                 'labelGetter' => 'getLink',
                 'placeholderGetters' => array('id' => 'getAttachmentId'),
                 'urlPattern' => 'viewCandidateAttachment?attachId={id}'),
-            ),
-            array(
-                'name' => 'Recuirter',
-                'isSortable' => true,
-                'sortField' => 'jv.recruiter_id',
-                'elementType' => 'label',
-                'elementProperty' => array('getter' => 'getRecruiterFullName'),
-
             )
     );
-
+		
 	protected function init() {
 		$headerList = array();
-		for ($i = 1; $i < 8; $i++) {
+		for ($i = 1; $i < 7; $i++) {
 			$headerList[$i] = new ListHeader();
             $headerList[$i]->populateFromArray(self::$headerInfoArray[$i - 1]);
 		}

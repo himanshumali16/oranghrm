@@ -23,11 +23,11 @@ class ohrmListComponent extends sfComponent {
         $this->setTemplateVariables();
 
         $this->params = array();
-        
+     
         foreach( $this->getVarHolder()->getAll() as $param => $val) {
                 $this->params[$param] = $val;
         }
-
+    
         $recordsLimit = self::$itemsPerPage;//sfConfig::get('app_items_per_page');
         $pageNo = $request->getParameter('pageNo', 1);
 

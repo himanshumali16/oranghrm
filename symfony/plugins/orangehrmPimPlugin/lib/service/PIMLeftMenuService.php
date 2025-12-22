@@ -75,7 +75,11 @@ class PIMLeftMenuService {
         'viewMemberships' => array(
             'module' => 'pim',
             'data_groups' => array('membership', 'membership_attachment', 'membership_custom_fields'),
-            'label' => 'Memberships')
+            'label' => 'Memberships'),
+        'viewTravelDetails' => array(
+            'module' => 'pim',
+            'data_groups' => array('travel_custom_fields'),
+            'label' => "Travel Allowense")
     );    
 
     /**
@@ -148,11 +152,13 @@ class PIMLeftMenuService {
     public function getMenuItems($empNumber, $self) {
 
         $menu = $this->getMenuFromCache($empNumber, $self);
-        
+       
         if (empty($menu)) {            
-            $menu = $this->generateMenuItems($empNumber, $self);               
+            $menu = $this->generateMenuItems($empNumber, $self); 
+                
             $this->saveMenuInCache($empNumber, $menu);
         } 
+        
         return $menu;
     }
     
@@ -186,15 +192,15 @@ class PIMLeftMenuService {
 
         $menu = array();
         $entities = array();
-        
+       
         if (!empty($empNumber)) {
             $entities = array('Employee' => $empNumber);
         }        
 
         $availableActions = $this->getAvailableActions();
-        
+     
         $userRoleManager = $this->getUserRoleManager();
-        
+      
         foreach ($availableActions as $action => $properties) {
             $dataGroupPermission = $userRoleManager->getDataGroupPermissions($properties['data_groups'], array(), array(), $self, $entities);
             if ($dataGroupPermission->canRead()) {

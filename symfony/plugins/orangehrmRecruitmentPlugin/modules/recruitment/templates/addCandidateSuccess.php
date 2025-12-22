@@ -18,6 +18,109 @@
  *
  */
 ?>
+<style>
+    .job-vacancy-box {
+        max-width: 900px;
+        margin: 20px auto;
+        background: #fff;
+        border-radius: 6px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+
+    .job-vacancy-box .head {
+        border-bottom: 1px solid #eee;
+    }
+
+
+    .job-vacancy-box h1 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+
+    .inner {
+        padding: 20px;
+    }
+
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+    }
+
+
+    .form-group label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+
+    .form-group em {
+        color: red;
+    }
+
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+
+    .form-group textarea {
+        resize: vertical;
+    }
+
+
+    .full-width {
+        margin-top: 15px;
+    }
+
+
+    .checkbox-group {
+        display: flex;
+        gap: 20px;
+        margin: 15px 0;
+    }
+
+
+    .checkbox-group label {
+        font-weight: 500;
+    }
+
+
+    .form-actions {
+        text-align: right;
+        margin-top: 20px;
+    }
+
+
+    .btn-primary {
+        background: #f28c28;
+        color: #fff;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+
+    .btn-primary:hover {
+        background: #e07b16;
+    }
+
+    form ol {
+        border-bottom: none;
+    }
+</style>
 <?php use_javascripts_for_form($form) ?>
 <?php use_stylesheets_for_form($form) ?>
 
@@ -45,194 +148,200 @@ foreach ($jobVacancyList as $vacancy) {
 }
 ?>
 <style type="text/css">
-.actionDrpDown {
-    width: 170px;
-    margin:1px 10px 0 10px;
-}    
+    .actionDrpDown {
+        width: 170px;
+        margin: 1px 10px 0 10px;
+    }
 </style>
 <?php
 $userId = sfContext::getInstance()->getUser()->getAttribute('auth.userRoleId');
 
-if($candidatePermissions->canRead()){?>
-<div class="box" id="addCandidate">
+if ($candidatePermissions->canRead()) { ?>
+    <div class="box job-vacancy-box" id="addCandidate">
 
-    <div class="head"><h1 id="addCandidateHeading"><?php echo $title; ?></h1></div>
-    <div class="inner">
-        <?php include_partial('global/flash_messages', array('prefix' => 'addcandidate')); ?>
-        <form name="frmAddCandidate" id="frmAddCandidate" method="post" action="<?php echo url_for('recruitment/addCandidate?id=' . $candidateId); ?>" enctype="multipart/form-data">
+        <div class="head">
+            <h1 id="addCandidateHeading"><?php echo $title; ?></h1>
+        </div>
+        <div class="inner">
+            <?php include_partial('global/flash_messages', array('prefix' => 'addcandidate')); ?>
+            <form name="frmAddCandidate" id="frmAddCandidate" method="post"
+                action="<?php echo url_for('recruitment/addCandidate?id=' . $candidateId); ?>"
+                enctype="multipart/form-data">
 
-            <?php echo $form['_csrf_token']; ?>
-            <fieldset>
-                <ol>
-                    <li class="line nameContainer">
+                <?php echo $form['_csrf_token']; ?>
+                <fieldset>
+                    <ol>
+                        <li class="line nameContainer">
 
-                        <label class="hasTopFieldHelp"><?php echo __('Full Name'); ?></label>
-                        <ol class="fieldsInLine">
-                            <li>
-                                <div class="fieldDescription"><em>*</em> <?php echo __('First Name'); ?></div>
-                                <?php echo $form['firstName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
-                            </li>
-                            <li>
-                                <div class="fieldDescription"><?php echo __('Middle Name'); ?></div>
-                                 <?php echo $form['middleName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
-                            </li>
-                            <li>
-                                <div class="fieldDescription"><em>*</em> <?php echo __('Last Name'); ?></div>
-                                <?php echo $form['lastName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
-                            </li>
-                        </ol>                        
+                            <label class="hasTopFieldHelp"><?php echo __('Full Name'); ?></label>
+                            <ol class="fieldsInLine">
+                                <li>
+                                    <div class="fieldDescription"><em>*</em> <?php echo __('First Name'); ?></div>
+                                    <?php echo $form['firstName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
+                                </li>
+                                <li>
+                                    <div class="fieldDescription"><?php echo __('Middle Name'); ?></div>
+                                    <?php echo $form['middleName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
+                                </li>
+                                <li>
+                                    <div class="fieldDescription"><em>*</em> <?php echo __('Last Name'); ?></div>
+                                    <?php echo $form['lastName']->render(array("class" => "formInputText", "maxlength" => 35)); ?>
+                                </li>
+                            </ol>
 
-                    </li>
+                        </li>
 
-                    <li>
+                        <li>
 
-                        <?php echo $form['email']->renderLabel(__('Email') . ' <em>*</em>'); ?>
-                        <?php echo $form['email']->render(array("class" => "formInputText")); ?>
-                    </li>
-                    <li>
-                        <?php echo $form['contactNo']->renderLabel(__('Contact No'), array("class " => "contactNoLable")); ?>
-                        <?php echo $form['contactNo']->render(array("class" => "contactNo")); ?>
-                    </li>
-                </ol>
-                <ol>
-                    <li  class="line">
-                        <?php echo $form['vacancy']->renderLabel(__('Job Vacancy'), array("class" => "vacancyDrpLabel")); ?>
-                        <?php echo $form['vacancy']->render(array("class" => "vacancyDrp")); ?>
+                            <?php echo $form['email']->renderLabel(__('Email') . ' <em>*</em>'); ?>
+                            <?php echo $form['email']->render(array("class" => "formInputText")); ?>
+                        </li>
+                        <li>
+                            <?php echo $form['contactNo']->renderLabel(__('Contact No'), array("class " => "contactNoLable")); ?>
+                            <?php echo $form['contactNo']->render(array("class" => "contactNo")); ?>
+                        </li>
+                    </ol>
+                    <ol>
+                        <li class="line">
+                            <?php echo $form['vacancy']->renderLabel(__('Job Vacancy'), array("class" => "vacancyDrpLabel")); ?>
+                            <?php echo $form['vacancy']->render(array("class" => "vacancyDrp")); ?>
 
-                        <?php 
-                            
-                        if ($candidateId > 0) : ?>
-                            <?php $existingVacancyList = $actionForm->candidate->getJobCandidateVacancy(); ?>
-                            <?php if ($existingVacancyList[0]->getVacancyId() > 0) : ?>
-                        <div id="actionPane" style="float:left; width:600px; padding-top:0px">
-                                <?php $i = 0 ?>
-                                <?php foreach ($existingVacancyList as $candidateVacancy) {
-                                    ?>
-                                    <div id="<?php echo $i ?>">
-                                    <?php
-                                    $widgetName = $candidateVacancy->getId();
-                                    echo $actionForm[$widgetName]->render(array("class" => "actionDrpDown"));
-                                    ?> 
-                                <span class="status" style="font-weight: bold"><?php echo __("Status") . ": " . __(ucwords(strtolower($candidateVacancy->getStatus()))); ?></span>
-                                    <?php
-                                }
-                                $i++;
-                                ?>
+                            <?php
 
-                                <?php //} ?>
+                            if ($candidateId > 0): ?>
+                                <?php $existingVacancyList = $actionForm->candidate->getJobCandidateVacancy(); ?>
+                                <?php if ($existingVacancyList[0]->getVacancyId() > 0): ?>
+                                    <div id="actionPane">
+                                        <?php $i = 0 ?>
+                                        <?php foreach ($existingVacancyList as $candidateVacancy) {
+                                            ?>
+                                            <div id="<?php echo $i ?>">
+                                                <?php
+                                                $widgetName = $candidateVacancy->getId();
+                                                echo $actionForm[$widgetName]->render(array("class" => "actionDrpDown"));
+                                                ?>
+                                                <span class="status"
+                                                    style="font-weight: bold"><?php echo __("Status") . ": " . __(ucwords(strtolower($candidateVacancy->getStatus()))); ?></span>
+                                                <?php
+                                        }
+                                        $i++;
+                                        ?>
 
-                            <?php endif; ?>
+                                            <?php //} ?>
+
+                                        <?php endif; ?>
+                                    <?php endif; ?>
+                        </li>
+
+                        <!-- Resume block : Begins -->
+
+                        <li>
+
+                            <?php
+                            if ($form->attachment == "") {
+                                echo $form['resume']->renderLabel(__('Resume'), array("class " => "resume"));
+                                echo $form['resume']->render();
+                                echo "<label class=\"fieldHelpBottom\">" . __(CommonMessages::FILE_LABEL_DOC) . "</label>";
+                            } else {
+                                $attachment = $form->attachment;
+                                $linkHtml = "<div id=\"fileLink\"><a target=\"_blank\" class=\"fileLink\" href=\"";
+                                $linkHtml .= url_for('recruitment/viewCandidateAttachment?attachId=' . $attachment->getId());
+                                $linkHtml .= "\">{$attachmentName}</a></div>";
+
+                                echo $form['resumeUpdate']->renderLabel(__('Resume'));
+                                echo $linkHtml;
+                                echo "<li class=\"radio noLabel\" id=\"radio\">";
+                                echo $form['resumeUpdate']->render(array("class" => "fileEditOptions"));
+                                echo "</li>";
+                                echo "<li id=\"fileUploadSection\" class=\"noLabel\">";
+                                echo $form['resume']->renderLabel(' ');
+                                echo $form['resume']->render(array("class " => "duplexBox"));
+                                echo "<label class=\"fieldHelpBottom\">" . __(CommonMessages::FILE_LABEL_DOC) . "</label>";
+                                echo "</li>";
+                            }
+                            ?>
+                        </li>
+
+                        <!-- Resume block : Ends -->
+
+                        <li>
+                            <?php echo $form['keyWords']->renderLabel(__('Keywords'), array("class " => "keywrd")); ?>
+                            <?php echo $form['keyWords']->render(array("class" => "keyWords")); ?>
+                        </li>
+                        <li>
+                            <?php echo $form['comment']->renderLabel(__('Comment'), array("class " => "comment")); ?>
+                            <?php echo $form['comment']->render(array("class" => "formInputText", "cols" => 35, "rows" => 4)); ?>
+                        </li>
+                        <li>
+                            <?php echo $form['appliedDate']->renderLabel(__('Date of Application'), array("class " => "appDate")); ?>
+                            <?php echo $form['appliedDate']->render(array("class" => "formDateInput")); ?>
+                        </li>
+                        <li>
+                            <?php echo $form['consentToKeepData']->renderLabel(__('Consent to keep data')); ?>
+                            <?php echo $form['consentToKeepData']->render(array("class" => "checkbox")); ?>
+                        </li>
+                        <li class="required new">
+                            <em>*</em> <?php echo __(CommonMessages::REQUIRED_FIELD); ?>
+                        </li>
+                    </ol>
+                    <p>
+
+                        <?php if ($edit): ?>
+                            <?php if (($candidatePermissions->canCreate() && empty($candidateId)) || ($candidatePermissions->canUpdate() && $candidateId > 0) || $userId == 5) { ?>
+                                <input type="button" id="btnSave" value="<?php echo __("Save"); ?>" />
+                            <?php } ?>
                         <?php endif; ?>
-                    </li>
+                        <?php if ($candidateId > 0): ?>
+                            <input type="button" class="cancel" id="btnBack" value="<?php echo __("Back"); ?>" />
+                        <?php endif; ?>
 
-                    <!-- Resume block : Begins -->
+                    </p>
+                </fieldset>
+            </form>
+        </div>
 
-                    <li>    
-
-                        <?php
-                        if ($form->attachment == "") {
-                            echo $form['resume']->renderLabel(__('Resume'), array("class " => "resume"));
-                            echo $form['resume']->render();
-                            echo "<label class=\"fieldHelpBottom\">" . __(CommonMessages::FILE_LABEL_DOC) . "</label>";
-                        } else {
-                            $attachment = $form->attachment;
-                            $linkHtml = "<div id=\"fileLink\"><a target=\"_blank\" class=\"fileLink\" href=\"";
-                            $linkHtml .= url_for('recruitment/viewCandidateAttachment?attachId=' . $attachment->getId());
-                            $linkHtml .= "\">{$attachmentName}</a></div>";
-
-                            echo $form['resumeUpdate']->renderLabel(__('Resume'));
-                            echo $linkHtml;
-                            echo "<li class=\"radio noLabel\" id=\"radio\">";
-                            echo $form['resumeUpdate']->render(array("class" => "fileEditOptions"));
-                            echo "</li>";
-                            echo "<li id=\"fileUploadSection\" class=\"noLabel\">";
-                            echo $form['resume']->renderLabel(' ');
-                            echo $form['resume']->render(array("class " => "duplexBox"));
-                            echo "<label class=\"fieldHelpBottom\">" . __(CommonMessages::FILE_LABEL_DOC) . "</label>";
-                            echo "</li>";
-                        }
-                        ?>
-                    </li>
-
-                    <!-- Resume block : Ends -->
-
-                    <li>
-                        <?php echo $form['keyWords']->renderLabel(__('Keywords'), array("class " => "keywrd")); ?>
-                        <?php echo $form['keyWords']->render(array("class" => "keyWords")); ?>
-                    </li>
-                    <li>
-                        <?php echo $form['comment']->renderLabel(__('Comment'), array("class " => "comment")); ?>
-                        <?php echo $form['comment']->render(array("class" => "formInputText", "cols" => 35, "rows" => 4)); ?>
-                    </li>
-                    <li>
-                        <?php echo $form['appliedDate']->renderLabel(__('Date of Application'), array("class " => "appDate")); ?>
-                        <?php echo $form['appliedDate']->render(array("class" => "formDateInput")); ?>
-                    </li>
-                    <li>
-                        <?php echo $form['consentToKeepData']->renderLabel(__('Consent to keep data')); ?>
-                        <?php echo $form['consentToKeepData']->render(array("class" => "checkbox")); ?>
-                    </li>
-                    <li class="required new">
-                        <em>*</em> <?php echo __(CommonMessages::REQUIRED_FIELD); ?>
-                    </li>
-                </ol>
-                <p>
-
-                    <?php if ($edit): ?>
-                        <?php if(($candidatePermissions->canCreate() && empty($candidateId)) || ($candidatePermissions->canUpdate() && $candidateId > 0) || $userId == 5) {?>
-                        <input type="button"id="btnSave" value="<?php echo __("Save"); ?>"/>
-                        <?php }?>
-                    <?php endif; ?>
-                    <?php if ($candidateId > 0): ?>
-                        <input type="button" class="cancel" id="btnBack" value="<?php echo __("Back"); ?>"/>
-                    <?php endif; ?>
-
-                </p>
-            </fieldset>
-        </form>
     </div>
 
-</div>
+    <?php if ($candidateId > 0): ?>
+        <?php $existingVacancyList = $actionForm->candidate->getJobCandidateVacancy(); ?>
+        <?php include_component('core', 'ohrmList', $parmetersForListCompoment); ?>
+    <?php endif; ?>
 
-<?php if ($candidateId > 0) : ?>
-    <?php $existingVacancyList = $actionForm->candidate->getJobCandidateVacancy(); ?>
-    <?php include_component('core', 'ohrmList', $parmetersForListCompoment); ?>
-<?php endif; ?>
+    <!-- Confirmation box - delete HTML: Begins -->
+    <div class="modal hide" id="deleteConfirmation">
+        <div class="modal-header">
+            <a class="close" data-dismiss="modal">×</a>
+            <h3><?php echo __('OrangeHRM - Confirmation Required'); ?></h3>
+        </div>
+        <div class="modal-body">
+            <p><?php echo __(CommonMessages::DELETE_CONFIRMATION); ?></p>
+        </div>
+        <div class="modal-footer">
+            <input type="button" class="btn" data-dismiss="modal" id="dialogDeleteBtn" value="<?php echo __('Ok'); ?>" />
+            <input type="button" class="btn reset" data-dismiss="modal" value="<?php echo __('Cancel'); ?>" />
+        </div>
+    </div>
+    <!-- Confirmation box HTML: Ends -->
 
-<!-- Confirmation box - delete HTML: Begins -->
-<div class="modal hide" id="deleteConfirmation">
-    <div class="modal-header">
-        <a class="close" data-dismiss="modal">×</a>
-        <h3><?php echo __('OrangeHRM - Confirmation Required'); ?></h3>
+    <!-- Confirmation box - remove vacancies & save HTML: Begins -->
+    <div class="modal hide" id="deleteConfirmationForSave">
+        <div class="modal-header">
+            <a class="close" data-dismiss="modal">×</a>
+            <h3><?php echo __('OrangeHRM - Confirmation Required'); ?></h3>
+        </div>
+        <div class="modal-body">
+            <p><?php echo __("This action will remove previous vacancy"); ?></p>
+            <br>
+            <p><?php echo __('Remove?'); ?></p>
+        </div>
+        <div class="modal-footer">
+            <input type="button" class="btn" data-dismiss="modal" id="dialogSaveButton" value="<?php echo __('Ok'); ?>" />
+            <input type="button" class="btn reset" data-dismiss="modal" id="dialogCancelButton"
+                value="<?php echo __('Cancel'); ?>" />
+        </div>
     </div>
-    <div class="modal-body">
-        <p><?php echo __(CommonMessages::DELETE_CONFIRMATION); ?></p>
-    </div>
-    <div class="modal-footer">
-        <input type="button" class="btn" data-dismiss="modal" id="dialogDeleteBtn" value="<?php echo __('Ok'); ?>" />
-        <input type="button" class="btn reset" data-dismiss="modal" value="<?php echo __('Cancel'); ?>" />
-    </div>
-</div>
-<!-- Confirmation box HTML: Ends -->
-
-<!-- Confirmation box - remove vacancies & save HTML: Begins -->
-<div class="modal hide" id="deleteConfirmationForSave">
-    <div class="modal-header">
-        <a class="close" data-dismiss="modal">×</a>
-        <h3><?php echo __('OrangeHRM - Confirmation Required'); ?></h3>
-    </div>
-    <div class="modal-body">
-        <p><?php echo __("This action will remove previous vacancy"); ?></p>
-        <br>
-        <p><?php echo __('Remove?'); ?></p>
-    </div>
-    <div class="modal-footer">
-        <input type="button" class="btn" data-dismiss="modal" id="dialogSaveButton" value="<?php echo __('Ok'); ?>" />
-        <input type="button" class="btn reset" data-dismiss="modal" id="dialogCancelButton" value="<?php echo __('Cancel'); ?>" />
-    </div>
-</div>
-<!-- Confirmation box remove vacancies & save HTML: Ends -->
-<?php }?>
+    <!-- Confirmation box remove vacancies & save HTML: Ends -->
+<?php } ?>
 <script type="text/javascript">
     //<![CDATA[
     var datepickerDateFormat = '<?php echo get_datepicker_date_format($sf_user->getDateFormat()); ?>';
@@ -265,7 +374,7 @@ if($candidatePermissions->canRead()){?>
     var interviewAction = '<?php echo WorkflowStateMachine::RECRUITMENT_APPLICATION_ACTION_SHEDULE_INTERVIEW; ?>';
     var interviewAction2 = '<?php echo WorkflowStateMachine::RECRUITMENT_APPLICATION_ACTION_SHEDULE_2ND_INTERVIEW; ?>';
     var removeAction = '<?php echo JobCandidateVacancy::REMOVE; ?>';
-    var lang_remove =  '<?php echo __js("Remove"); ?>';
+    var lang_remove = '<?php echo __js("Remove"); ?>';
     var lang_editCandidateTitle = "<?php echo __js('Edit Candidate'); ?>";
     var editRights = "<?php echo $edit; ?>";
     var activeStatus = "<?php echo JobCandidate::ACTIVE; ?>";

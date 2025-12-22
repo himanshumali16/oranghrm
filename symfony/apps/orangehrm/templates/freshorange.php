@@ -4,6 +4,7 @@
 // Can be overridden by: slot('header', get_partial('module/partial'));
 include_slot('header', get_partial('global/header'));
 $subscribed = $sf_user->isSubscribed();
+
 ?>
 
     </head>
@@ -16,7 +17,7 @@ $subscribed = $sf_user->isSubscribed();
                 <a href="#" id="welcome" class="panelTrigger"><?php echo __("Welcome %username%", array("%username%" => $sf_user->getAttribute('auth.firstName'))); ?></a>
                 <?php include_component('buzz', 'viewNotification'); ?>
                 <?php include_component('help', 'viewHelp'); ?>
-                <?php if(!$subscribed) { ?>
+                <!-- <?php if(!$subscribed) { ?>
                     <div id="MP_btn">
                         <input id="Subscriber_link" type="button" class="button" value="<?php echo __('Subscribe'); ?>"/>
                     </div>
@@ -27,7 +28,7 @@ $subscribed = $sf_user->isSubscribed();
                     <div id="MP_btn">
                         <input id="MP_link" type="button" class="button" value="<?php echo __('Marketplace'); ?>"/>
                     </div>
-                <?php } ?>
+                <?php } ?> -->
                 <script>
                     var marketplaceURL = "<?php echo url_for('marketPlace/ohrmAddons'); ?>";
                     var SubscriberURL = "<?php echo url_for('pim/subscriber'); ?>";

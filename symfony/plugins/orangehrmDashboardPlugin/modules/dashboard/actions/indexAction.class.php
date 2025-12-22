@@ -63,7 +63,7 @@ class indexAction extends BaseDashboardAction {
                         'action_name' => 'quickLaunchPanel',
                         'top' => 4,
                         'left' => 5,
-                        'ohrm_module' => 'time,leave',
+                        'ohrm_module' => 'time,leave,recruitment',
                         'loadDefault' => 'true'
                     ))
         ));
@@ -73,6 +73,7 @@ class indexAction extends BaseDashboardAction {
 
     public function getGrapghPanel() {
         $isAdmin = $this->getUser()->getAttribute('user')->isAdmin();
+      
         if ($isAdmin) {
             $allowedPanels = array(array(
                     'name' => 'Employee Distribution by Subunit',

@@ -21,4 +21,12 @@ link3:
   target: '_self'
   image: 'MyTimesheet.png'
   ohrm_module: 'time'
+
+link4:
+  name: My info
+  url: 'pim/viewMyDetails'
+  plugin: orangehrmPimPlugin
+  target: '_self'
+  image: 'user-data.png'
+  ohrm_module: 'pim'
     

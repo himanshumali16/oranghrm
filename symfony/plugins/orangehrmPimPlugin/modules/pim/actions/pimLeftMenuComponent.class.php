@@ -73,6 +73,7 @@ class pimLeftMenuComponent extends sfComponent {
         
         $this->photographPermissions = $userRoleManager->getDataGroupPermissions(
                 array('photograph'), array(), array(), $self, $entities);
+               
  
         $this->menuItems = $this->getLeftMenuService()->getMenuItems($this->empNumber, $self);
 

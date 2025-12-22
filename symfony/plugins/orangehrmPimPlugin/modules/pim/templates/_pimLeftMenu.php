@@ -17,6 +17,7 @@
 
     <ul id="sidenav">
         <?php
+       
         foreach ($menuItems as $action => $properties):
             $label = $properties['label'];
             $listClass = ($action == $currentAction) ? ' class="selected"' : '';

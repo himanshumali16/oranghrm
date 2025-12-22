@@ -31,8 +31,9 @@ use_javascript(plugin_web_path('orangehrmDashboardPlugin', 'js/jquery.easing.1.3
     <div id="dashboard-quick-launch-panel-menu_holder">
         <table class="quickLaungeContainer">
             <?php
+            
             $links = $links->getRawValue();
-           
+          
             if ($links) :
                 $numLinks = count($links);
                 $numCols = ceil($numLinks / $numRows);

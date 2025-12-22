@@ -25,19 +25,123 @@ use_stylesheet(plugin_web_path('orangehrmRecruitmentPlugin', 'css/addJobVacancyS
 use_javascript(plugin_web_path('orangehrmRecruitmentPlugin', 'js/addJobVacancySuccess'));
 
 ?>
+<style>
+    .job-vacancy-box {
+        max-width: 900px;
+        margin: 20px auto;
+        background: #fff;
+        border-radius: 6px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+
+    .job-vacancy-box .head {
+        border-bottom: 1px solid #eee;
+    }
+
+
+    .job-vacancy-box h1 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+
+    .inner {
+        padding: 20px;
+    }
+
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+    }
+
+
+    .form-group label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+
+    .form-group em {
+        color: red;
+    }
+
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+
+    .form-group textarea {
+        resize: vertical;
+    }
+
+
+    .full-width {
+        margin-top: 15px;
+    }
+
+
+    .checkbox-group {
+        display: flex;
+        gap: 20px;
+        margin: 15px 0;
+    }
+
+
+    .checkbox-group label {
+        font-weight: 500;
+    }
+
+
+    .form-actions {
+        text-align: right;
+        margin-top: 20px;
+    }
+
+
+    .btn-primary {
+        background: #f28c28;
+        color: #fff;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+
+    .btn-primary:hover {
+        background: #e07b16;
+    }
+
+    form ol {
+        border-bottom: none;
+    }
+</style>
 <?php
 $userId = sfContext::getInstance()->getUser()->getAttribute('auth.userRoleId');
 
 if (($vacancyPermissions->canRead() && isset($vacancyId)) || ($vacancyPermissions->canCreate() && empty($vacancyId)) || $userId == 6 || $userId == 5) { ?>
-    <div class="box" id="addJobVacancy">
+    <div class="box job-vacancy-box" id="addJobVacancy">
 
         <div class="head">
-            <h1><?php echo isset($vacancyId) ? __('Edit Job Vacancy') : __('Add Job Vacancy'); ?></h1>
+            <h1 style="text-align: center;">
+                <?php echo isset($vacancyId) ? __('Edit Job Vacancy') : __('Add Job Vacancy'); ?></h1>
         </div>
 
         <div class="inner">
             <?php include_partial('global/flash_messages'); ?>
-            <form name="frmAddJobVacancy" id="frmAddJobVacancy" method="post">
+            <form name="frmAddJobVacancy" id="frmAddJobVacancy" method="post" style="padding:30px 200px 70px;">
 
                 <?php echo $form['_csrf_token']; ?>
                 <?php
@@ -104,7 +208,7 @@ if (($vacancyPermissions->canRead() && isset($vacancyId)) || ($vacancyPermission
                             </li>
                         </div>
                     </ol>
-                    <p>
+                    <p style="padding:10px 138px;">
                         <?php
 
 

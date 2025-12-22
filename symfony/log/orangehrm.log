@@ -13666,3 +13666,330 @@ Fri 12 Dec 2025 04:37:10 PM IST,912 [9774] ERROR orangehrm - Exception in Regist
 Fri 12 Dec 2025 04:37:10 PM IST,912 [9774] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
 Fri 12 Dec 2025 04:37:11 PM IST,150 [9774] ERROR orangehrm - Exception in Registration Data Sync
 Fri 12 Dec 2025 04:37:11 PM IST,150 [9774] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 12:11:02 PM IST,672 [12776] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 12:11:02 PM IST,673 [12776] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 12:11:02 PM IST,922 [12776] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 12:11:02 PM IST,922 [12776] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:00:27 PM IST,210 [12913] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:00:27 PM IST,211 [12913] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:00:27 PM IST,473 [12913] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:00:27 PM IST,473 [12913] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:26:34 PM IST,325 [12774] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:26:34 PM IST,325 [12774] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:26:34 PM IST,584 [12774] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:26:34 PM IST,584 [12774] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:26:52 PM IST,553 [12778] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:26:52 PM IST,554 [12778] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:26:52 PM IST,814 [12778] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:26:52 PM IST,862 [12778] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:27:09 PM IST,010 [38273] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:27:09 PM IST,010 [38273] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 03:27:09 PM IST,252 [38273] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 03:27:09 PM IST,252 [38273] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 04:53:56 PM IST,034 [12913] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:53:56 PM IST,034 [12913] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 04:53:56 PM IST,283 [12913] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:53:56 PM IST,283 [12913] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 04:57:09 PM IST,086 [12916] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:57:09 PM IST,086 [12916] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[13-Dec-2025 16:57:29 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] Network is unreachable
+[13-Dec-2025 16:57:29 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] Network is unreachable
+[13-Dec-2025 16:57:32 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] Network is unreachable
+[13-Dec-2025 16:57:32 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] Network is unreachable
+Sat 13 Dec 2025 04:57:38 PM IST,194 [12916] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:57:38 PM IST,194 [12916] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 04:57:43 PM IST,962 [12775] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:57:43 PM IST,962 [12775] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 04:57:44 PM IST,204 [12775] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 04:57:44 PM IST,204 [12775] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 05:18:30 PM IST,056 [12775] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 05:18:30 PM IST,056 [12775] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 05:18:30 PM IST,305 [12775] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 05:18:30 PM IST,305 [12775] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 05:20:32 PM IST,112 [46914] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 05:20:32 PM IST,112 [46914] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 13 Dec 2025 05:20:32 PM IST,359 [46914] ERROR orangehrm - Exception in Registration Data Sync
+Sat 13 Dec 2025 05:20:32 PM IST,360 [46914] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:10:08 AM IST,857 [42248] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:10:08 AM IST,859 [42248] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:10:09 AM IST,174 [42248] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:10:09 AM IST,175 [42248] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:41:14 AM IST,625 [46230] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:41:14 AM IST,625 [46230] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:41:14 AM IST,868 [46230] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:41:14 AM IST,868 [46230] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:49:33 AM IST,976 [42248] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:49:33 AM IST,976 [42248] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 15 Dec 2025 11:49:34 AM IST,214 [42248] ERROR orangehrm - Exception in Registration Data Sync
+Mon 15 Dec 2025 11:49:34 AM IST,214 [42248] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 09:36:34 AM IST,086 [990] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 09:36:34 AM IST,088 [990] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 09:36:34 AM IST,368 [990] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 09:36:34 AM IST,368 [990] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:33:24 AM IST,635 [8873] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:33:24 AM IST,636 [8873] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:33:24 AM IST,880 [8873] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:33:24 AM IST,880 [8873] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[16-Dec-2025 10:44:18 Asia/Calcutta] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ComponentProperty::populateFromArray() must be of the type array, null given, called in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/CandidateHeaderFactory.php on line 61 and defined in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/component/ComponentProperty.php:4
+Stack trace:
+#0 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/CandidateHeaderFactory.php(61): ComponentProperty->populateFromArray()
+#1 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/ohrmListHeaderFactory.php(167): CandidateHeaderFactory->init()
+#2 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/ohrmListHeaderFactory.php(34): ohrmListConfigurationFactory->__init()
+#3 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/modules/core/actions/ohrmListComponent.class.php(57): ohrmListConfigurationFactory->showGroupHeaders()
+#4 /var/www/html/orangehrm-4.10.1/ in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/component/ComponentProperty.php on line 4
+[16-Dec-2025 10:44:43 Asia/Calcutta] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ComponentProperty::populateFromArray() must be of the type array, null given, called in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/CandidateHeaderFactory.php on line 61 and defined in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/component/ComponentProperty.php:4
+Stack trace:
+#0 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/CandidateHeaderFactory.php(61): ComponentProperty->populateFromArray()
+#1 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/ohrmListHeaderFactory.php(167): CandidateHeaderFactory->init()
+#2 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/ohrmListHeaderFactory.php(34): ohrmListConfigurationFactory->__init()
+#3 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/modules/core/actions/ohrmListComponent.class.php(57): ohrmListConfigurationFactory->showGroupHeaders()
+#4 /var/www/html/orangehrm-4.10.1/ in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/component/ComponentProperty.php on line 4
+Tue 16 Dec 2025 10:45:35 AM IST,539 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:45:35 AM IST,539 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:45:35 AM IST,776 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:45:35 AM IST,776 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:45:57 AM IST,783 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:45:57 AM IST,783 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:45:58 AM IST,033 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:45:58 AM IST,033 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:46:08 AM IST,266 [8872] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:46:08 AM IST,266 [8872] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 10:46:08 AM IST,505 [8872] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 10:46:08 AM IST,505 [8872] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 11:45:44 AM IST,219 [8873] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 11:45:44 AM IST,219 [8873] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 11:45:44 AM IST,455 [8873] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 11:45:44 AM IST,455 [8873] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 11:49:00 AM IST,867 [8888] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 11:49:00 AM IST,867 [8888] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 11:49:01 AM IST,101 [8888] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 11:49:01 AM IST,101 [8888] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:48:42 PM IST,796 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:48:42 PM IST,796 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:48:43 PM IST,038 [9045] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:48:43 PM IST,038 [9045] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:48:56 PM IST,134 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:48:56 PM IST,134 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:48:56 PM IST,402 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:48:56 PM IST,402 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:49:27 PM IST,638 [9070] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:49:27 PM IST,639 [9070] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 12:49:27 PM IST,875 [9070] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 12:49:27 PM IST,875 [9070] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 01:27:06 PM IST,933 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 01:27:06 PM IST,933 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 01:27:07 PM IST,195 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 01:27:07 PM IST,195 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 01:29:36 PM IST,721 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 01:29:36 PM IST,721 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 01:29:36 PM IST,960 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 01:29:36 PM IST,960 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 02:19:30 PM IST,134 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 02:19:30 PM IST,134 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 02:19:30 PM IST,383 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 02:19:30 PM IST,383 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 02:19:37 PM IST,814 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 02:19:37 PM IST,814 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 02:19:38 PM IST,053 [10616] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 02:19:38 PM IST,053 [10616] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 03:11:48 PM IST,358 [10641] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 03:11:48 PM IST,358 [10641] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 03:11:48 PM IST,598 [10641] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 03:11:48 PM IST,598 [10641] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[16-Dec-2025 15:29:58 Asia/Calcutta] PHP Parse error:  syntax error, unexpected '$headerListnew' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST) in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/list/CandidateHeaderFactory.php on line 66
+Tue 16 Dec 2025 04:22:25 PM IST,316 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 04:22:25 PM IST,316 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 04:22:25 PM IST,557 [8871] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 04:22:25 PM IST,557 [8871] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 05:52:37 PM IST,298 [32751] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 05:52:37 PM IST,298 [32751] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Tue 16 Dec 2025 05:52:37 PM IST,539 [32751] ERROR orangehrm - Exception in Registration Data Sync
+Tue 16 Dec 2025 05:52:37 PM IST,539 [32751] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 10:04:41 AM IST,727 [984] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 10:04:41 AM IST,728 [984] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 10:04:41 AM IST,973 [984] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 10:04:41 AM IST,973 [984] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 07:13:19 AM UTC,733 [6366] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 07:13:19 AM UTC,735 [6366] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 07:13:19 AM UTC,978 [6366] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 07:13:19 AM UTC,978 [6366] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[18-Dec-2025 07:13:20 UTC] PHP Parse error:  syntax error, unexpected token "match" in /var/www/html/orangehrm-4.10.1/symfony/lib/vendor/bjeavons/zxcvbn-php/src/Matchers/DateMatch.php on line 5
+Thu 18 Dec 2025 01:11:56 PM IST,805 [19888] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 01:11:56 PM IST,805 [19888] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 01:11:57 PM IST,061 [19888] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 01:11:57 PM IST,061 [19888] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 02:12:25 PM IST,430 [20002] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 02:12:25 PM IST,430 [20002] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Thu 18 Dec 2025 02:12:25 PM IST,674 [20002] ERROR orangehrm - Exception in Registration Data Sync
+Thu 18 Dec 2025 02:12:25 PM IST,674 [20002] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 12:43:37 PM IST,274 [9710] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 12:43:37 PM IST,275 [9710] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 12:43:37 PM IST,520 [9710] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 12:43:37 PM IST,520 [9710] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 01:21:03 PM IST,295 [17582] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 01:21:03 PM IST,295 [17582] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 01:21:03 PM IST,535 [17582] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 01:21:03 PM IST,535 [17582] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 01:21:09 PM IST,068 [17583] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 01:21:09 PM IST,068 [17583] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 01:21:09 PM IST,320 [17583] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 01:21:09 PM IST,320 [17583] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 02:19:38 PM IST,315 [17856] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 02:19:38 PM IST,315 [17856] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 02:19:38 PM IST,549 [17856] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 02:19:38 PM IST,550 [17856] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 02:19:44 PM IST,644 [17582] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 02:19:44 PM IST,644 [17582] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 02:19:44 PM IST,887 [17582] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 02:19:44 PM IST,887 [17582] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 03:15:13 PM IST,727 [17586] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 03:15:13 PM IST,727 [17586] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 03:15:13 PM IST,973 [17586] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 03:15:13 PM IST,974 [17586] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:05:24 PM IST,868 [950] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:05:24 PM IST,870 [950] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:05:25 PM IST,113 [950] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:05:25 PM IST,113 [950] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:39:12 PM IST,852 [947] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:39:12 PM IST,852 [947] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:39:13 PM IST,094 [947] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:39:13 PM IST,094 [947] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:40:54 PM IST,527 [947] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:40:54 PM IST,527 [947] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Fri 19 Dec 2025 05:40:54 PM IST,774 [947] ERROR orangehrm - Exception in Registration Data Sync
+Fri 19 Dec 2025 05:40:54 PM IST,775 [947] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 10:26:44 AM IST,701 [984] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 10:26:44 AM IST,702 [984] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 10:26:44 AM IST,948 [984] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 10:26:44 AM IST,948 [984] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 11:00:33 AM IST,596 [8901] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 11:00:33 AM IST,597 [8901] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 11:00:33 AM IST,840 [8901] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 11:00:33 AM IST,840 [8901] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 12:04:07 PM IST,097 [8904] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 12:04:07 PM IST,097 [8904] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 12:04:07 PM IST,335 [8904] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 12:04:07 PM IST,335 [8904] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[20-Dec-2025 12:26:47 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] Connection timed out
+[20-Dec-2025 12:26:48 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:26:54 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:27:00 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:27:03 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:27:09 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:27:46 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:36:28 Asia/Calcutta] PDO Connection Error: SQLSTATE[HY000] [2002] No route to host
+[20-Dec-2025 12:37:44 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'DashboardService' not found in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmDashboardPlugin/modules/dashboard/actions/BaseDashboardAction.class.php:75
+Stack trace:
+#0 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmDashboardPlugin/modules/dashboard/actions/quickLaunchPanelAction.class.php(33): BaseDashboardAction->getDashboardService()
+#1 /var/www/html/orangehrm-4.10.1/symfony/cache/orangehrm/prod/config/config_core_compile.yml.php(967): quickLaunchPanelAction->execute()
+#2 /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmCorePlugin/lib/filter/orangehrmExecutionFilter.php(43): sfExecutionFilter->executeAction()
+#3 /var/www/html/orangehrm-4.10.1/symfony/cache/orangehrm/prod/config/config_core_compile.yml.php(962): orangehrmExecutionFilter->executeAction()
+#4 /var/www/html/orangehrm-4.10.1/symfony/cache/orangehrm/prod/config/config_core_compile.yml.php(948): sfExecutionFilter->handleAction()
+#5 /var/www/html/orangehrm-4.10.1/symfony/cache/orangehrm/prod/config/co in /var/www/html/orangehrm-4.10.1/symfony/plugins/orangehrmDashboardPlugin/modules/dashboard/actions/BaseDashboardAction.class.php on line 75
+Sat 20 Dec 2025 01:16:54 PM IST,678 [15093] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 01:16:54 PM IST,678 [15093] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 01:16:54 PM IST,917 [15093] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 01:16:54 PM IST,917 [15093] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 02:19:46 PM IST,577 [20642] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 02:19:46 PM IST,577 [20642] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 02:19:46 PM IST,821 [20642] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 02:19:46 PM IST,821 [20642] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[20-Dec-2025 14:47:46 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:47:49 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:48:07 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:49:37 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:49:52 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:49:54 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:49:56 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:13 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:14 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:15 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:39 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:41 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:41 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:42 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:57 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:51:58 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:08 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:08 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:09 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:09 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:10 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:10 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:11 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:11 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:13 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:13 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:16 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:16 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:18 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:18 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:18 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:18 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:19 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:19 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:52:28 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:53:04 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:53:05 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:53:06 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:53:07 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:53:07 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 14:55:54 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmPimPlugin/images/MyTimesheet.png" (/).
+[20-Dec-2025 15:00:23 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/user-data.png" (/).
+[20-Dec-2025 15:00:24 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/user-data.png" (/).
+[20-Dec-2025 15:00:25 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/user-data.png" (/).
+[20-Dec-2025 15:00:25 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/user-data.png" (/).
+[20-Dec-2025 15:00:25 Asia/Calcutta] Empty module and/or action after parsing the URL "/webres_623ad8eb2a8472.80706437/orangehrmTimePlugin/images/user-data.png" (/).
+Sat 20 Dec 2025 05:58:33 PM IST,554 [25508] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 05:58:33 PM IST,554 [25508] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 05:58:33 PM IST,800 [25508] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 05:58:33 PM IST,800 [25508] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:24:11 PM IST,640 [25887] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:24:11 PM IST,640 [25887] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:24:11 PM IST,880 [25887] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:24:11 PM IST,880 [25887] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+[20-Dec-2025 18:24:25 Asia/Calcutta] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 98381824 bytes) in /var/www/html/orangehrm-4.10.1/symfony/apps/orangehrm/templates/freshorange.php on line 8
+Sat 20 Dec 2025 06:24:54 PM IST,534 [25508] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:24:54 PM IST,534 [25508] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:24:54 PM IST,778 [25508] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:24:54 PM IST,779 [25508] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:19 PM IST,425 [25626] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:19 PM IST,425 [25626] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:19 PM IST,670 [25626] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:19 PM IST,670 [25626] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:31 PM IST,310 [8918] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:31 PM IST,310 [8918] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:31 PM IST,555 [8918] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:31 PM IST,555 [8918] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:42 PM IST,580 [8918] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:42 PM IST,580 [8918] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Sat 20 Dec 2025 06:25:42 PM IST,821 [8918] ERROR orangehrm - Exception in Registration Data Sync
+Sat 20 Dec 2025 06:25:42 PM IST,821 [8918] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 10:09:15 AM IST,564 [1030] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 10:09:15 AM IST,565 [1030] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 10:09:16 AM IST,287 [1030] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 10:09:16 AM IST,287 [1030] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:03:11 AM IST,432 [1031] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:03:11 AM IST,432 [1031] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:03:12 AM IST,193 [1031] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:03:12 AM IST,193 [1031] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:03:39 AM IST,670 [10185] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:03:39 AM IST,671 [10185] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:03:39 AM IST,914 [10185] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:03:39 AM IST,914 [10185] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:04:13 AM IST,678 [10184] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:04:13 AM IST,679 [10184] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 11:04:13 AM IST,926 [10184] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 11:04:13 AM IST,926 [10184] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 02:31:30 PM IST,049 [116502] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 02:31:30 PM IST,050 [116502] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 02:31:30 PM IST,291 [116502] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 02:31:30 PM IST,291 [116502] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 03:00:32 PM IST,387 [116506] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 03:00:32 PM IST,387 [116506] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 03:00:32 PM IST,645 [116506] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 03:00:32 PM IST,645 [116506] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 03:00:52 PM IST,918 [116506] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 03:00:52 PM IST,918 [116506] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response
+Mon 22 Dec 2025 03:00:53 PM IST,177 [116506] ERROR orangehrm - Exception in Registration Data Sync
+Mon 22 Dec 2025 03:00:53 PM IST,177 [116506] ERROR orangehrm - Client error: `POST https://ospenguin.orangehrm.com` resulted in a `400 Bad Request` response

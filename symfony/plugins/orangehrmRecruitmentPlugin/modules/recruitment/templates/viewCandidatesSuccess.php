@@ -29,25 +29,26 @@
 
     <div class="inner">
 
-        <form name="frmSrchCandidates" id="frmSrchCandidates" method="post" action="<?php echo url_for('recruitment/viewCandidates'); ?>">
-            
+        <form name="frmSrchCandidates" id="frmSrchCandidates" method="post"
+            action="<?php echo url_for('recruitment/viewCandidates'); ?>">
+
             <fieldset>
-              
+
                 <ol>
                     <?php echo $form->render(); ?>
                     <?php include_component('core', 'ohrmPluginPannel', array('location' => 'listing_layout_navigation_bar_1')); ?>
                 </ol>
-                            
+
                 <p>
                     <input type="button" id="btnSrch" value="<?php echo __("Search") ?>" name="btnSrch" />
-                    <input type="button" class="reset" id="btnRst" value="<?php echo __("Reset") ?>" name="btnSrch" />                    
+                    <input type="button" class="reset" id="btnRst" value="<?php echo __("Reset") ?>" name="btnSrch" />
                 </p>
             </fieldset>
 
 
 
 
-            
+
         </form>
     </div>
     <a href="#" class="toggle tiptip" title="<?php echo __(CommonMessages::TOGGABLE_DEFAULT_MESSAGE); ?>">&gt;</a>
@@ -62,12 +63,9 @@
 
     </div>
 <?php }
-$checkacess = [6,1,3,5];
-if (in_array($userId,$checkacess)) { ?>
-
-    <?php 
-    
-    include_component('core', 'ohrmList', $parmetersForListCompoment); ?>
+$checkacess = [6, 1, 3, 5];
+if (in_array($userId, $checkacess)) { ?>
+    <?php include_component('core', 'ohrmList', $parmetersForListCompoment); ?>
 <?php } ?>
 
 
@@ -87,7 +85,8 @@ if (in_array($userId,$checkacess)) { ?>
 </div>
 <!-- Confirmation box HTML: Ends -->
 
-<form name="frmHiddenParam" id="frmHiddenParam" method="post" action="<?php echo url_for('recruitment/viewCandidates'); ?>">
+<form name="frmHiddenParam" id="frmHiddenParam" method="post"
+    action="<?php echo url_for('recruitment/viewCandidates'); ?>">
     <input type="hidden" name="pageNo" id="pageNo" value="<?php //echo $form->pageNo;        ?>" />
     <input type="hidden" name="hdnAction" id="hdnAction" value="search" />
 </form>
@@ -105,7 +104,7 @@ if (in_array($userId,$checkacess)) { ?>
     //<![CDATA[
     var datepickerDateFormat = '<?php echo get_datepicker_date_format($sf_user->getDateFormat()); ?>';
     var lang_validDateMsg = '<?php echo __js(ValidationMessages::DATE_FORMAT_INVALID, array('%format%' => str_replace('yy', 'yyyy', get_datepicker_date_format($sf_user->getDateFormat())))) ?>';
-    var candidates = <?php echo str_replace('&#039;', "'", $form->getCandidateListAsJson()) ?> ;
+    var candidates = <?php echo str_replace('&#039;', "'", $form->getCandidateListAsJson()) ?>;
     var vacancyListUrl = '<?php echo url_for('recruitment/getVacancyListForJobTitleJson?mode=' . getVacancyListForJobTitleJsonAction::MODE_CANDIDATES . '&jobTitle='); ?>';
     var hiringManagerListUrlForJobTitle = '<?php echo url_for('recruitment/getHiringManagerListJson?mode=' . getVacancyListForJobTitleJsonAction::MODE_CANDIDATES . '&jobTitle='); ?>';
     var hiringManagerListUrlForVacancyId = '<?php echo url_for('recruitment/getHiringManagerListJson?mode=' . getVacancyListForJobTitleJsonAction::MODE_CANDIDATES . '&vacancyId='); ?>';
@@ -121,4 +120,3 @@ if (in_array($userId,$checkacess)) { ?>
 
     //]]>
 </script>
-

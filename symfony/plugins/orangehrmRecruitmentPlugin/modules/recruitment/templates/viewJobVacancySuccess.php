@@ -18,6 +18,7 @@
  *
  */
 ?>
+
 <div class="box searchForm toggableForm" id="srchVacancy">
 
     <div class="head">
@@ -31,7 +32,7 @@
             action="<?php echo url_for('recruitment/viewJobVacancy'); ?>">
             <fieldset>
                 <?php echo $form['_csrf_token']; ?>
-                <ol>
+                <ol style="position: relative; max-width: 66%; max-height: 126px;">
                     <li>
                         <?php echo $form['jobTitle']->renderLabel(__('Job Title'), array("class" => "jobTitleLabel")); ?>
                         <?php echo $form['jobTitle']->render(array("class" => "drpDown", "maxlength" => 50)); ?>
@@ -53,6 +54,8 @@
                         <?php echo $form['datelist']->render(array("class" => "drpDown", "maxlength" => 50)); ?>
                     </li>
                 </ol>
+
+                
 
                 <p>
                     <input type="button" id="btnSrch" value="<?php echo __("Search") ?>" name="btnSrch" />
